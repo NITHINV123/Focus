@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Keep these colours in step with ui/Theme.kt -->
+    <style name="Theme.Focus" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#F2B84B</item>
+        <item name="android:windowBackground">#101820</item>
+        <item name="android:statusBarColor">#101820</item>
+        <item name="android:navigationBarColor">#101820</item>
+    </style>
+</resources>
